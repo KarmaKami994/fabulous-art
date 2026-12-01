@@ -3,9 +3,14 @@ type InventoryFilterControl = HTMLInputElement | HTMLSelectElement;
 const inventoryBody = document.querySelector<HTMLTableSectionElement>('#inventory-body');
 const inventoryFilterCount = document.querySelector<HTMLElement>('#inventory-filter-count');
 const inventoryFilterReset = document.querySelector<HTMLButtonElement>('#inventory-filter-reset');
-const inventoryFilters = Array.from(
-  document.querySelectorAll<InventoryFilterControl>('[data-inventory-filter]'),
-);
+const inventoryFilters: InventoryFilterControl[] = [];
+// Narrow the DOM elements at runtime instead of using the conflicting
+// Element generic from the Cloudflare Workers type declarations.
+document.querySelectorAll('[data-inventory-filter]').forEach((control) => {
+  if (control instanceof HTMLInputElement || control instanceof HTMLSelectElement) {
+    inventoryFilters.push(control);
+  }
+});
 
 function normalizeFilterText(value: string): string {
   return value

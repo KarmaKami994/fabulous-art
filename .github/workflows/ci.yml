@@ -9,9 +9,9 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: npm
@@ -27,3 +27,14 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      # Report existing vulnerabilities separately from build correctness.
+      - name: Security audit (all dependencies)
+        if: always()
+        continue-on-error: true
+        run: npm audit --json
+
+      - name: Security audit (excluding dev dependencies)
+        if: always()
+        continue-on-error: true
+        run: npm audit --omit=dev --json

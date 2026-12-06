@@ -2,6 +2,19 @@
   "r2_base": "https://pub-4c1a1d3bcc4f437faf31c8e1bea0cb6c.r2.dev",
   "works": [
     {
+      "title": "Contract",
+      "slug": "contract",
+      "thumbnail": "portfolio/Thumbnail/Contract.png",
+      "fullsize": "portfolio/Fullsize/Contract_full.png",
+      "size": "100 x 140 cm",
+      "medium": "Charcoal on paper",
+      "year": 2026,
+      "price": "CHF 16'000",
+      "sold": false,
+      "description_de": "Contract ist kein Vertrag auf Papier, sondern das felsenfeste Versprechen an sich selbst. In der verschwommenen Dynamik einer Frau mit Aktentasche verdichtet sich der reine Ehrgeiz: Die Welt um sie herum löst sich in Bewegung auf, während der Fokus glasklar bleibt. Das Kunstwerk fängt jene kompromisslose Energie ein, die entsteht, wenn man den eigenen Weg unerschütterlich bis zum Erfolg geht. Ein rasender Wettlauf, der keine Hindernisse kennt, sondern nur das Ziel.",
+      "description_en": "Contract is not an agreement on paper, but a rock-solid promise to oneself. In the blurred motion of a woman carrying a briefcase, pure ambition takes shape: the world around her dissolves into movement while her focus stays crystal clear. The artwork captures the uncompromising energy that emerges when you follow your own path unwaveringly to success. A relentless race that knows no obstacles, only the goal."
+    },
+    {
       "title": "Deep Breath",
       "slug": "deep-breath",
       "thumbnail": "portfolio/Thumbnail/Deepbreath.png",

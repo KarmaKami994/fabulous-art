@@ -2,6 +2,19 @@
   "r2_base": "https://pub-4c1a1d3bcc4f437faf31c8e1bea0cb6c.r2.dev",
   "works": [
     {
+      "title": "Predator",
+      "slug": "predator",
+      "thumbnail": "portfolio/Thumbnail/Predator.png",
+      "fullsize": "portfolio/Fullsize/Predator_full.png",
+      "size": "100 x 125 cm",
+      "medium": "Charcoal on paper",
+      "year": 2026,
+      "price": "CHF 16'000",
+      "sold": false,
+      "description_de": "Wir blicken auf Schatten, Stoff und Statur und glauben zu wissen, wer herrscht und wer fällt. Doch die wahre Macht liegt nicht in der äusseren Erscheinung.\n\nPredator reisst die Masken unserer Vorurteile herunter. Es ist der stille Moment, in dem die Zuflucht zur Falle wird und der vermeintlich Beschützte längst der Gejagte ist. Glaub niemals der Hülle, die du siehst, denn die gefährlichste Raubkatze lächelt dich manchmal mit den Augen eines Kindes an.",
+      "description_en": "We look at shadow, fabric and stature and think we know who rules and who falls. But true power does not lie in outward appearance. Predator tears down the masks of our prejudices. It is the quiet moment when a refuge turns into a trap, and the one who seemed protected has long since become the hunted. Never trust the shell you see, because the most dangerous predator sometimes smiles at you with the eyes of a child."
+    },
+    {
       "title": "Contract",
       "slug": "contract",
       "thumbnail": "portfolio/Thumbnail/Contract.png",
